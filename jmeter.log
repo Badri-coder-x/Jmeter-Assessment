@@ -1,0 +1,455 @@
+2025-12-10 16:01:58,658 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-12-10 16:01:58,681 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2025-12-10 16:01:58,681 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: java.version=25
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: os.name=Windows 10
+2025-12-10 16:01:58,689 INFO o.a.j.JMeter: os.arch=amd64
+2025-12-10 16:01:58,691 INFO o.a.j.JMeter: os.version=10.0
+2025-12-10 16:01:58,691 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-12-10 16:01:58,691 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-10 16:01:58,691 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-12-10 16:01:58,691 INFO o.a.j.JMeter: Available Processors =4
+2025-12-10 16:01:58,707 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-12-10 16:01:58,708 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-12-10 16:01:58,708 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2025-12-10 16:01:58,708 INFO o.a.j.JMeter: user.dir  =C:\Users\Administrator\Desktop\Jmeter Assessment
+2025-12-10 16:01:58,709 INFO o.a.j.JMeter: PWD       =C:\Users\Administrator\Desktop\Jmeter Assessment
+2025-12-10 16:01:58,712 INFO o.a.j.JMeter: IP: 172.19.37.199 Name: b4003863bca3550 FullName: 172.19.37.199
+2025-12-10 16:01:58,725 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\Administrator\Desktop\Jmeter Assessment\result'
+2025-12-10 16:01:58,727 INFO o.a.j.s.FileServer: Default base='C:\Users\Administrator\Desktop\Jmeter Assessment'
+2025-12-10 16:01:58,728 INFO o.a.j.s.FileServer: Set new base='C:\Users\Administrator\Desktop\Jmeter Assessment'
+2025-12-10 16:01:59,077 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-10 16:01:59,103 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-10 16:01:59,107 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-10 16:01:59,112 INFO o.a.j.s.SaveService: Loading file: Testing-Demowebapp.jmx
+2025-12-10 16:01:59,176 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2025-12-10 16:01:59,180 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2025-12-10 16:01:59,209 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-10 16:01:59,210 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-10 16:01:59,210 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-10 16:01:59,210 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-10 16:01:59,210 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-12-10 16:01:59,210 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-10 16:01:59,285 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-12-10 16:01:59,290 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-12-10 16:01:59,290 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: report.jtl
+2025-12-10 16:01:59,291 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2025-12-10 16:01:59,292 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-12-10 16:01:59,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-12-10 16:01:59,298 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-12-10 16:01:59,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-12-10 16:01:59,300 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-12-10 16:01:59,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,304 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,304 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,304 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,304 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,304 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-10 16:01:59,306 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-10 16:01:59,306 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-12-10 16:01:59,306 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-12-10 16:01:59,307 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-10 16:01:59,307 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-12-10 16:01:59,307 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-12-10 16:01:59,324 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-12-10 16:01:59,325 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-10 16:01:59,325 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-10 16:01:59,330 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-12-10 16:01:59,330 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-12-10 16:01:59,397 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-webdriver-4.13.0.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-10 16:01:59,423 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-10 16:01:59,431 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-10 16:01:59,570 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-3.1.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-10 16:01:59,646 INFO o.a.j.JMeter: Running test (1765362719646)
+2025-12-10 16:01:59,674 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group 1
+2025-12-10 16:01:59,674 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group Thread Group 1.
+2025-12-10 16:01:59,674 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-10 16:01:59,675 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=10 ramp-up=120 delayedStart=false
+2025-12-10 16:01:59,692 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-12-10 16:01:59,692 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Thread Group 2
+2025-12-10 16:01:59,692 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group Thread Group 2.
+2025-12-10 16:01:59,692 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-10 16:01:59,692 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=10 ramp-up=120 delayedStart=false
+2025-12-10 16:01:59,693 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-12-10 16:01:59,694 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-12-10 16:01:59,695 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-12-10 16:01:59,695 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-12-10 16:01:59,703 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2025-12-10 16:01:59,703 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : Thread Group 3
+2025-12-10 16:01:59,703 INFO o.a.j.e.StandardJMeterEngine: Starting 40 threads for group Thread Group 3.
+2025-12-10 16:01:59,704 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-10 16:01:59,704 INFO k.a.j.t.AbstractSimpleThreadGroup: Starting thread group number 3 threads 40
+2025-12-10 16:01:59,770 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-1
+2025-12-10 16:01:59,773 INFO o.a.j.s.FileServer: Stored: C:/Users/Administrator/Desktop/Jmeter Assessment/emails.csv
+2025-12-10 16:01:59,774 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-1
+2025-12-10 16:01:59,782 INFO k.a.j.t.AbstractSimpleThreadGroup: Started thread group number 3
+2025-12-10 16:01:59,782 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-12-10 16:01:59,790 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-2
+2025-12-10 16:01:59,792 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-1
+2025-12-10 16:01:59,794 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-3
+2025-12-10 16:01:59,796 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-4
+2025-12-10 16:01:59,798 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-7
+2025-12-10 16:01:59,799 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-5
+2025-12-10 16:01:59,800 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-6
+2025-12-10 16:01:59,801 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-8
+2025-12-10 16:01:59,802 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-9
+2025-12-10 16:01:59,806 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-10
+2025-12-10 16:01:59,807 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-11
+2025-12-10 16:01:59,808 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-12
+2025-12-10 16:01:59,809 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-13
+2025-12-10 16:01:59,811 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-14
+2025-12-10 16:01:59,812 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-15
+2025-12-10 16:01:59,813 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-16
+2025-12-10 16:01:59,815 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-17
+2025-12-10 16:01:59,819 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-19
+2025-12-10 16:01:59,821 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-18
+2025-12-10 16:01:59,823 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-20
+2025-12-10 16:02:00,816 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = b4003863bca3550
+2025-12-10 16:02:00,820 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-12-10 16:02:00,889 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-12-10 16:02:00,897 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-12-10 16:02:00,897 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-12-10 16:02:01,123 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-12-10 16:02:01,127 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-12-10 16:02:01,127 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-12-10 16:02:02,704 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-37
+2025-12-10 16:02:02,704 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-32
+2025-12-10 16:02:02,704 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-31
+2025-12-10 16:02:02,706 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-34
+2025-12-10 16:02:02,704 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-38
+2025-12-10 16:02:02,708 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-36
+2025-12-10 16:02:02,708 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-40
+2025-12-10 16:02:02,710 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-33
+2025-12-10 16:02:02,710 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-35
+2025-12-10 16:02:02,711 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-39
+2025-12-10 16:02:02,712 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-22
+2025-12-10 16:02:02,713 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-24
+2025-12-10 16:02:02,713 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-21
+2025-12-10 16:02:02,714 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-25
+2025-12-10 16:02:02,714 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-23
+2025-12-10 16:02:02,715 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-26
+2025-12-10 16:02:02,715 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-27
+2025-12-10 16:02:02,715 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-29
+2025-12-10 16:02:02,716 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-30
+2025-12-10 16:02:02,716 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 3 3-28
+2025-12-10 16:02:02,920 INFO o.a.j.p.h.p.BaseParser: Created org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-10 16:02:02,999 INFO o.a.j.p.h.s.ResourcesDownloader: Creating ResourcesDownloader with keepalive_inseconds : 60
+2025-12-10 16:02:04,078 INFO o.a.j.p.h.p.BaseParser: Created org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-10 16:02:04,079 INFO o.a.j.p.h.p.BaseParser: Created org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-10 16:02:04,440 WARN c.h.c.r.e.LoggingCSSParseErrorHandler: Browser compliant mode skipped CSS from [5:56] starting at token '
+' until [34:1] to token '}' (based on com.helger.css.parser.ParseException: Encountered unexpected token: "@media" "@media"
+    at line 6, column 1.
+
+Was expecting one of:
+
+    ","
+    "{"
+    <S>
+)
+2025-12-10 16:02:05,011 INFO o.a.j.r.Summariser: summary +      1 in 00:00:05 =    0.2/s Avg:  4136 Min:  4136 Max:  4136 Err:     1 (100.00%) Active: 42 Started: 42 Finished: 0
+2025-12-10 16:02:11,769 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-2
+2025-12-10 16:02:11,782 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-2
+2025-12-10 16:02:23,771 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-3
+2025-12-10 16:02:23,776 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-3
+2025-12-10 16:02:30,006 INFO o.a.j.r.Summariser: summary +    272 in 00:00:25 =   10.9/s Avg:  3242 Min:   226 Max: 25107 Err:    33 (12.13%) Active: 46 Started: 46 Finished: 0
+2025-12-10 16:02:35,767 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-4
+2025-12-10 16:02:35,775 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-4
+2025-12-10 16:02:41,913 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-1
+2025-12-10 16:02:41,914 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-1
+2025-12-10 16:02:42,394 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:42,800 INFO o.a.j.r.Summariser: summary =    273 in 00:00:30 =    9.0/s Avg:  3245 Min:   226 Max: 25107 Err:    34 (12.45%)
+2025-12-10 16:02:43,305 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-1
+2025-12-10 16:02:43,305 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-1
+2025-12-10 16:02:44,021 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:44,707 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,128 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,288 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,369 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,429 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,508 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,594 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,776 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:46,986 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:47,217 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:47,764 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-5
+2025-12-10 16:02:47,776 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-5
+2025-12-10 16:02:48,386 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:48,401 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:48,615 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:48,750 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:49,344 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:49,392 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:49,767 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:49,890 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:49,955 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,066 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,129 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,545 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,593 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,654 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,671 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:50,848 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:51,093 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:51,518 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:51,535 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:51,993 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:52,063 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:52,135 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:52,178 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:52,563 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:52,614 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,013 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,336 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,342 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,556 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,772 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:53,855 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,016 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,240 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,556 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,570 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,691 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,739 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,833 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:54,895 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,042 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,177 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,298 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,344 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,487 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,584 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,650 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,655 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,799 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:55,839 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:56,145 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:56,249 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:56,589 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:56,909 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:57,075 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:57,364 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:57,522 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:57,875 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:57,910 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,025 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,074 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,710 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,810 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,850 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,868 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,881 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,889 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,889 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:58,955 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,138 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,413 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,413 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,450 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,527 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,678 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,775 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-6
+2025-12-10 16:02:59,792 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-6
+2025-12-10 16:02:59,891 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:02:59,902 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,367 INFO o.a.j.r.Summariser: summary +    339 in 00:00:30 =   11.2/s Avg:  3068 Min:   265 Max: 15989 Err:   107 (31.56%) Active: 50 Started: 52 Finished: 2
+2025-12-10 16:03:00,369 INFO o.a.j.r.Summariser: summary =    612 in 00:01:01 =   10.1/s Avg:  3147 Min:   226 Max: 25107 Err:   141 (23.04%)
+2025-12-10 16:03:00,369 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,371 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,541 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,581 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,697 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,708 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,832 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,842 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,861 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,953 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:00,980 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:01,004 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:01,298 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:01,403 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:01,903 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:01,903 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-4
+2025-12-10 16:03:02,163 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:02,164 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-37
+2025-12-10 16:03:02,228 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:02,228 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-35
+2025-12-10 16:03:02,376 WARN o.a.j.p.h.s.HTTPSamplerBase: Existing CookieManager HTTP Cookie Manager superseded by HTTP Cookie Manager
+2025-12-10 16:03:02,377 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-18
+2025-12-10 16:03:02,579 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-2
+2025-12-10 16:03:02,579 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-2
+2025-12-10 16:03:02,749 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-7
+2025-12-10 16:03:02,750 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-7
+2025-12-10 16:03:02,792 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-28
+2025-12-10 16:03:02,793 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-28
+2025-12-10 16:03:02,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-10
+2025-12-10 16:03:02,917 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-10
+2025-12-10 16:03:02,918 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-34
+2025-12-10 16:03:02,918 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-34
+2025-12-10 16:03:02,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-3
+2025-12-10 16:03:02,965 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-3
+2025-12-10 16:03:03,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-22
+2025-12-10 16:03:03,426 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-22
+2025-12-10 16:03:03,440 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-1
+2025-12-10 16:03:03,440 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-1
+2025-12-10 16:03:03,447 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-26
+2025-12-10 16:03:03,447 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-26
+2025-12-10 16:03:03,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-33
+2025-12-10 16:03:03,451 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-33
+2025-12-10 16:03:03,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-36
+2025-12-10 16:03:03,830 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-36
+2025-12-10 16:03:04,200 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-21
+2025-12-10 16:03:04,200 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-21
+2025-12-10 16:03:04,348 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-16
+2025-12-10 16:03:04,348 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-16
+2025-12-10 16:03:04,547 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-15
+2025-12-10 16:03:04,547 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-15
+2025-12-10 16:03:04,558 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-6
+2025-12-10 16:03:04,558 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-6
+2025-12-10 16:03:04,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-12
+2025-12-10 16:03:04,696 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-12
+2025-12-10 16:03:04,741 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-40
+2025-12-10 16:03:04,742 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-40
+2025-12-10 16:03:04,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-2
+2025-12-10 16:03:04,781 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-2
+2025-12-10 16:03:04,804 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-17
+2025-12-10 16:03:04,804 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-17
+2025-12-10 16:03:04,880 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-9
+2025-12-10 16:03:04,881 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-9
+2025-12-10 16:03:04,997 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-19
+2025-12-10 16:03:04,997 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-19
+2025-12-10 16:03:05,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-5
+2025-12-10 16:03:05,102 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-5
+2025-12-10 16:03:05,173 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-24
+2025-12-10 16:03:05,173 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-24
+2025-12-10 16:03:05,273 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-25
+2025-12-10 16:03:05,273 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-25
+2025-12-10 16:03:05,376 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-27
+2025-12-10 16:03:05,377 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-27
+2025-12-10 16:03:05,579 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-8
+2025-12-10 16:03:05,580 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-8
+2025-12-10 16:03:06,052 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-23
+2025-12-10 16:03:06,052 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-23
+2025-12-10 16:03:06,411 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-30
+2025-12-10 16:03:06,411 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-30
+2025-12-10 16:03:06,487 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-11
+2025-12-10 16:03:06,487 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-11
+2025-12-10 16:03:06,817 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-3
+2025-12-10 16:03:06,817 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-3
+2025-12-10 16:03:06,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-39
+2025-12-10 16:03:06,818 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-39
+2025-12-10 16:03:07,347 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-3
+2025-12-10 16:03:07,347 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-3
+2025-12-10 16:03:07,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-31
+2025-12-10 16:03:07,585 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-31
+2025-12-10 16:03:07,695 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-32
+2025-12-10 16:03:07,695 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-32
+2025-12-10 16:03:08,032 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-38
+2025-12-10 16:03:08,032 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-38
+2025-12-10 16:03:08,138 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-2
+2025-12-10 16:03:08,138 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-2
+2025-12-10 16:03:08,561 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-29
+2025-12-10 16:03:08,561 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-29
+2025-12-10 16:03:09,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-13
+2025-12-10 16:03:09,857 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-13
+2025-12-10 16:03:10,925 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-14
+2025-12-10 16:03:10,925 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-14
+2025-12-10 16:03:11,780 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-7
+2025-12-10 16:03:11,782 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-7
+2025-12-10 16:03:12,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 3 3-20
+2025-12-10 16:03:12,450 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 3 3-20
+2025-12-10 16:03:16,963 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-4
+2025-12-10 16:03:16,963 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-4
+2025-12-10 16:03:22,791 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-5
+2025-12-10 16:03:22,791 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-5
+2025-12-10 16:03:23,763 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-8
+2025-12-10 16:03:23,781 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-8
+2025-12-10 16:03:25,736 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-4
+2025-12-10 16:03:25,736 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-4
+2025-12-10 16:03:30,564 INFO o.a.j.r.Summariser: summary +    137 in 00:00:30 =    4.5/s Avg:  3016 Min:   231 Max: 13103 Err:    49 (35.77%) Active: 7 Started: 56 Finished: 49
+2025-12-10 16:03:30,565 INFO o.a.j.r.Summariser: summary =    749 in 00:01:31 =    8.2/s Avg:  3123 Min:   226 Max: 25107 Err:   190 (25.37%)
+2025-12-10 16:03:31,735 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-5
+2025-12-10 16:03:31,735 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-5
+2025-12-10 16:03:31,779 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-6
+2025-12-10 16:03:31,779 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-6
+2025-12-10 16:03:35,761 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-9
+2025-12-10 16:03:35,782 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-9
+2025-12-10 16:03:36,238 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-6
+2025-12-10 16:03:36,238 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-6
+2025-12-10 16:03:38,061 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-7
+2025-12-10 16:03:38,061 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-7
+2025-12-10 16:03:43,762 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-7
+2025-12-10 16:03:43,762 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-7
+2025-12-10 16:03:47,759 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1 1-10
+2025-12-10 16:03:47,784 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 2 2-10
+2025-12-10 16:03:54,988 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-8
+2025-12-10 16:03:54,989 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-8
+2025-12-10 16:03:56,515 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-8
+2025-12-10 16:03:56,516 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-8
+2025-12-10 16:04:00,451 INFO o.a.j.r.Summariser: summary +     56 in 00:00:30 =    1.9/s Avg:  1747 Min:   253 Max:  6326 Err:     6 (10.71%) Active: 4 Started: 60 Finished: 56
+2025-12-10 16:04:06,343 INFO o.a.j.r.Summariser: summary =    805 in 00:02:01 =    6.7/s Avg:  3027 Min:   226 Max: 25107 Err:   196 (24.35%)
+2025-12-10 16:04:10,799 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-9
+2025-12-10 16:04:10,799 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-9
+2025-12-10 16:04:14,491 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-9
+2025-12-10 16:04:14,491 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-9
+2025-12-10 16:04:25,162 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1 1-10
+2025-12-10 16:04:25,162 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1 1-10
+2025-12-10 16:04:29,126 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 2 2-10
+2025-12-10 16:04:29,126 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 2 2-10
+2025-12-10 16:04:29,127 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-12-10 16:04:29,127 INFO o.a.j.s.FileServer: Close: C:/Users/Administrator/Desktop/Jmeter Assessment/emails.csv
+2025-12-10 16:04:29,129 INFO o.a.j.r.Summariser: summary +     27 in 00:00:29 =    0.9/s Avg:  2053 Min:   247 Max: 10479 Err:     3 (11.11%) Active: 0 Started: 60 Finished: 60
+2025-12-10 16:04:29,129 INFO o.a.j.r.Summariser: summary =    832 in 00:02:29 =    5.6/s Avg:  2996 Min:   226 Max: 25107 Err:   199 (23.92%)
+2025-12-10 16:04:29,130 INFO o.a.j.JMeter: Generating Dashboard
+2025-12-10 16:04:29,130 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-12-10 16:04:29,146 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-12-10 16:04:29,749 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-12-10 16:04:29,749 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-12-10 16:04:29,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-12-10 16:04:29,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-12-10 16:04:29,773 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-12-10 16:04:29,776 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-12-10 16:04:29,777 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-12-10 16:04:29,777 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-12-10 16:04:29,938 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-12-10 16:04:29,940 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-12-10 16:04:29,941 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-12-10 16:04:29,941 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-12-10 16:04:30,047 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-12-10 16:04:30,048 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 70392 samples
+2025-12-10 16:04:30,048 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-12-10 16:04:30,048 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-12-10 16:04:30,048 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-12-10 16:04:30,061 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-12-10 16:04:30,063 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-12-10 16:04:30,065 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-12-10 16:04:30,088 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-12-10 16:04:30,089 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-12-10 16:04:30,091 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-12-10 16:04:30,092 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-12-10 16:04:30,094 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 157125 samples
+2025-12-10 16:04:30,094 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 31425 samples
+2025-12-10 16:04:30,094 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 10475 samples
+2025-12-10 16:04:30,095 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 10475 samples produced in 919ms on channel 0
+2025-12-10 16:04:30,095 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-12-10 16:04:30,242 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-12-10 16:04:30,243 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-12-10 16:04:30,243 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-12-10 16:04:30,245 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-12-10 16:04:30,246 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\Administrator\Desktop\Jmeter Assessment\result\statistics.json
+2025-12-10 16:04:30,411 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-12-10 16:04:30,415 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\Administrator\Desktop\Jmeter Assessment\result
+2025-12-10 16:04:30,804 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\Administrator\Desktop\Jmeter Assessment\result, creating folder structure
+2025-12-10 16:04:30,807 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\Administrator\Desktop\Jmeter Assessment\result', got message: C:\Users\Administrator\Desktop\Jmeter Assessment\result, found non empty folder with following content [C:\Users\Administrator\Desktop\Jmeter Assessment\result\statistics.json], will be ignored
+2025-12-10 16:04:31,827 INFO o.a.j.JMeter: Dashboard generated
